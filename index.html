@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramos Odontologia | Odontologia de Alto Padrão em Araraquara - SP</title>
+    <meta name="description" content="Ramos Odontologia: Sorrisos com saúde, função e confiança! Dr. Luís Otávio - Atendimento especializado no coração de Araraquara.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans (Tipografia limpa e moderna) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração de Identidade Visual (Inspirada nas artes enviadas) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0B4A8F',     /* Azul Royal da Logo nas artes */
+                        secondary: '#2596be',   /* Azul Claro/Ciano das artes */
+                        whatsapp: '#10B981',    /* Verde Esmeralda para conversão */
+                        whatsapphover: '#059669',
+                        dark: '#0f172a',        /* Cinza muito escuro para textos */
+                        medium: '#475569',      /* Cinza médio para subtítulos */
+                        light: '#f8fafc',       /* Off-White para fundos suaves */
+                    },
+                    boxShadow: {
+                        'premium': '0 10px 40px -10px rgba(11, 74, 143, 0.1)',
+                        'float': '0 20px 50px -20px rgba(0, 0, 0, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos Adicionais para Animações e Scroll -->
+    <style>
+        @keyframes pulse-soft {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+        .btn-whatsapp-pulse { animation: pulse-soft 2s infinite; }
+        
+        /* Barra de rolagem elegante */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Efeito de revelação suave */
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="font-sans text-dark bg-white antialiased selection:bg-secondary selection:text-white relative">
+
+    <!-- HEADER / NAVBAR (Mais espaçado e minimalista) -->
+    <header class="sticky top-0 bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 max-w-7xl flex justify-between items-center py-5">
+            
+            <!-- Logo Clean -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-2xl bg-light flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300 shadow-sm">
+                    <i class="fa-solid fa-tooth text-2xl"></i>
+                </div>
+                <div class="flex flex-col">
+                    <h1 class="text-2xl font-extrabold text-primary leading-none tracking-tight">RAMOS</h1>
+                    <span class="text-[11px] font-bold text-medium tracking-[0.2em] mt-1">ODONTOLOGIA</span>
+                </div>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden lg:flex items-center space-x-10 font-medium text-[15px] text-medium">
+                <a href="#inicio" class="hover:text-primary transition-colors">Início</a>
+                <a href="#campanhas" class="hover:text-primary transition-colors">Cuidado & Prevenção</a>
+                <a href="#especialidades" class="hover:text-primary transition-colors">Tratamentos</a>
+                <a href="#sobre" class="hover:text-primary transition-colors">A Clínica</a>
+            </nav>
+
+            <!-- Botão CTA Desktop -->
+            <a href="https://wa.me/5516999999999?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Ramos%20Odontologia." 
+               target="_blank"
+               class="hidden lg:flex items-center bg-whatsapp hover:bg-whatsapphover text-white px-7 py-3 rounded-full font-bold text-sm transition-all shadow-premium hover:-translate-y-1">
+                <i class="fa-brands fa-whatsapp text-lg mr-2"></i> Agendar Avaliação
+            </a>
+
+            <!-- Botão Menu Mobile -->
+            <button id="mobile-menu-btn" class="lg:hidden text-primary p-2 focus:outline-none">
+                <i class="fa-solid fa-bars text-3xl"></i>
+            </button>
+        </div>
+
+        <!-- Painel Mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full left-0 shadow-premium">
+            <div class="flex flex-col p-6 space-y-5 font-medium text-medium">
+                <a href="#inicio" class="mobile-link hover:text-primary">Início</a>
+                <a href="#campanhas" class="mobile-link hover:text-primary">Cuidado & Prevenção</a>
+                <a href="#especialidades" class="mobile-link hover:text-primary">Tratamentos</a>
+                <a href="#sobre" class="mobile-link hover:text-primary">A Clínica</a>
+                <a href="#localizacao" class="mobile-link hover:text-primary">Localização</a>
+                <div class="pt-4 border-t border-gray-100">
+                    <a href="https://wa.me/5516999999999" target="_blank" class="flex items-center justify-center bg-whatsapp text-white px-4 py-4 rounded-xl font-bold w-full">
+                        <i class="fa-brands fa-whatsapp text-xl mr-2"></i> Falar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION (Muito limpa, focada no título e na conversão) -->
+    <section id="inicio" class="relative bg-light pt-20 pb-32 overflow-hidden">
+        <!-- Elemento de design (círculos desfocados para dar profundidade) -->
+        <div class="absolute top-0 right-0 -mr-32 -mt-32 w-[500px] h-[500px] rounded-full bg-blue-100/50 blur-[80px]"></div>
+        
+        <div class="container mx-auto px-6 max-w-7xl relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Textos e CTA -->
+                <div class="order-2 lg:order-1 text-center lg:text-left mt-10 lg:mt-0">
+                    <div class="inline-flex items-center gap-2 bg-white text-primary font-bold text-xs px-4 py-2 rounded-full mb-8 shadow-sm border border-blue-50 tracking-wide uppercase">
+                        <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                        Araraquara - SP
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl lg:text-[56px] font-extrabold text-dark leading-[1.1] mb-6">
+                        Não espere a dor <span class="text-primary">decidir por você.</span>
+                    </h1>
+                    
+                    <p class="text-lg text-medium mb-10 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Recupere a saúde, a estética e a confiança do seu sorriso. Oferecemos um atendimento odontológico individualizado com tecnologia de ponta para cuidar de toda a sua família.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-5">
+                        <a href="https://wa.me/5516999999999" target="_blank" class="btn-whatsapp-pulse w-full sm:w-auto bg-whatsapp hover:bg-whatsapphover text-white text-[17px] font-bold py-4 px-10 rounded-full shadow-lg transition-transform transform hover:-translate-y-1 flex items-center justify-center">
+                            <i class="fa-brands fa-whatsapp text-2xl mr-3"></i> Agendar pelo WhatsApp
+                        </a>
+                    </div>
+
+                    <!-- Gatilhos de Confiança com mais respiro -->
+                    <div class="mt-12 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-8 border-t border-gray-200 pt-8">
+                        <div class="flex items-center gap-3 text-sm font-semibold text-medium">
+                            <div class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary"><i class="fa-solid fa-user-doctor"></i></div>
+                            Dr. Luís Otávio
+                        </div>
+                        <div class="flex items-center gap-3 text-sm font-semibold text-medium">
+                            <div class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary"><i class="fa-solid fa-id-card"></i></div>
+                            CROSP 139199
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagem Hero (Foto abstrata limpa de consultório, sem pessoas para evitar erros) -->
+                <div class="order-1 lg:order-2 relative reveal">
+                    <div class="relative rounded-[2.5rem] overflow-hidden shadow-float border-[8px] border-white z-10 aspect-[4/5] md:aspect-square object-cover">
+                        <!-- IMAGEM DE CONSULTÓRIO LIMPA (Substitui o problema do "fisioterapeuta") -->
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Consultório Odontológico Moderno" class="w-full h-full object-cover">
+                    </div>
+                    <!-- Card flutuante para dar um toque de design moderno -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-5 rounded-2xl shadow-premium border border-gray-50 flex items-center gap-4 z-20">
+                        <div class="w-12 h-12 bg-green-50 text-whatsapp rounded-full flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-dark text-sm">Atendimento</p>
+                            <p class="text-xs text-medium">Humanizado e focado em você</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CAMPANHAS & PREVENÇÃO (Onde entram as suas artes reais!) -->
+    <!-- Essa seção tem muito espaço (py-32) e fundo branco puro para destacar as fotos -->
+    <section id="campanhas" class="bg-white py-32">
+        <div class="container mx-auto px-6 max-w-7xl reveal">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="text-secondary font-bold tracking-[0.2em] uppercase text-xs mb-3 block">Educação em Saúde</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-dark mb-6">Seu sorriso afeta toda a sua saúde</h2>
+                <p class="text-medium text-lg">Muitos problemas graves começam de forma silenciosa. Conscientização é o primeiro passo para um tratamento de sucesso.</p>
+            </div>
+
+            <!-- Grid elegante para as suas 3 imagens -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14">
+                
+                <!-- Imagem 1: Dor -->
+                <div class="group rounded-3xl overflow-hidden shadow-premium hover:shadow-float transition-all duration-500 transform hover:-translate-y-2 bg-light">
+                    <!-- AQUI ENTRA SUA IMAGEM 1000913433.png -->
+                    <div class="aspect-square w-full overflow-hidden">
+                        <img src="1000913433.png" alt="Não espere a dor decidir por você" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="p-8 bg-white">
+                        <h3 class="text-xl font-bold text-primary mb-3">Urgências e Alívio</h3>
+                        <p class="text-medium text-sm leading-relaxed mb-6">A dor é um sinal de alerta do seu corpo. Diagnóstico rápido previne tratamentos mais complexos e perda dentária.</p>
+                        <a href="https://wa.me/5516999999999" class="text-sm font-bold text-secondary flex items-center hover:text-primary transition-colors">Agendar avaliação <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Imagem 2: Aparelho -->
+                <div class="group rounded-3xl overflow-hidden shadow-premium hover:shadow-float transition-all duration-500 transform hover:-translate-y-2 bg-light">
+                    <!-- AQUI ENTRA SUA IMAGEM 1000913435.png -->
+                    <div class="aspect-square w-full overflow-hidden">
+                        <img src="1000913435.png" alt="O aparelho só funciona se você colaborar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="p-8 bg-white">
+                        <h3 class="text-xl font-bold text-primary mb-3">Ortodontia</h3>
+                        <p class="text-medium text-sm leading-relaxed mb-6">O alinhamento não é só estética. Melhora a mastigação, respiração e evita desgastes precoces na articulação.</p>
+                        <a href="https://wa.me/5516999999999" class="text-sm font-bold text-secondary flex items-center hover:text-primary transition-colors">Agendar avaliação <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Imagem 3: Odontopediatria -->
+                <div class="group rounded-3xl overflow-hidden shadow-premium hover:shadow-float transition-all duration-500 transform hover:-translate-y-2 bg-light">
+                    <!-- AQUI ENTRA SUA IMAGEM 1000913434.png -->
+                    <div class="aspect-square w-full overflow-hidden">
+                        <img src="1000913434.png" alt="Primeira visita ao dentista" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                    <div class="p-8 bg-white">
+                        <h3 class="text-xl font-bold text-primary mb-3">Odontopediatria</h3>
+                        <p class="text-medium text-sm leading-relaxed mb-6">O cuidado precoce cria memórias positivas e garante um desenvolvimento oral saudável desde os primeiros dentinhos.</p>
+                        <a href="https://wa.me/5516999999999" class="text-sm font-bold text-secondary flex items-center hover:text-primary transition-colors">Agendar avaliação <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ESPECIALIDADES (Design mais limpo, ícones sutis) -->
+    <section id="especialidades" class="bg-light py-32 border-t border-gray-100">
+        <div class="container mx-auto px-6 max-w-7xl reveal">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+                <div class="max-w-2xl">
+                    <span class="text-secondary font-bold tracking-[0.2em] uppercase text-xs mb-3 block">Nossos Serviços</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-dark">Soluções completas e personalizadas</h2>
+                </div>
+            </div>
+
+            <!-- Grid com mais espaço (gap-8 a gap-10) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Card Serviço -->
+                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
+                        <i class="fa-solid fa-teeth-open text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Ortodontia</h3>
+                    <p class="text-medium text-sm leading-relaxed mb-8">Correção da mordida e alinhamento perfeito com aparelhos modernos e alinhadores estéticos.</p>
+                </div>
+
+                <!-- Card Serviço -->
+                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
+                        <i class="fa-solid fa-wand-magic-sparkles text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Estética & Clareamento</h3>
+                    <p class="text-medium text-sm leading-relaxed mb-8">Clareamento seguro e harmonização do formato dos dentes para um sorriso mais iluminado.</p>
+                </div>
+
+                <!-- Card Serviço -->
+                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
+                        <i class="fa-solid fa-pump-medical text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Limpeza Profissional</h3>
+                    <p class="text-medium text-sm leading-relaxed mb-8">Prevenção contra cáries e gengivite através da remoção profunda de placa e tártaro (Profilaxia).</p>
+                </div>
+
+                <!-- Card Serviço -->
+                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
+                        <i class="fa-solid fa-kit-medical text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Urgências e Dor</h3>
+                    <p class="text-medium text-sm leading-relaxed mb-8">Atendimento humanizado focado no alívio imediato da dor e tratamento de canais.</p>
+                </div>
+
+                <!-- Card Serviço -->
+                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
+                        <i class="fa-solid fa-child text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Odontopediatria</h3>
+                    <p class="text-medium text-sm leading-relaxed mb-8">Cuidado gentil e lúdico para construir uma relação sem medo entre a criança e o dentista.</p>
+                </div>
+
+                <!-- Card Serviço -->
+                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
+                        <i class="fa-solid fa-layer-group text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">Reabilitação Oral</h3>
+                    <p class="text-medium text-sm leading-relaxed mb-8">Restaurações estéticas de alta qualidade para devolver a função plena da sua mastigação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SOBRE O PROFISSIONAL E A CLÍNICA (Design Ultra Clean) -->
+    <section id="sobre" class="bg-white py-32 overflow-hidden relative border-t border-gray-50">
+        <div class="container mx-auto px-6 max-w-7xl relative z-10 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                
+                <!-- Área reservada para a foto do Doutor -->
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-light rounded-[3rem] transform -rotate-2 z-0"></div>
+                    
+                    <!-- LOCAL EXATO PARA A FOTO DO DR. LUIS OTÁVIO -->
+                    <!-- Recomendo uma foto dele sorrindo de braços cruzados, de jaleco, em fundo claro ou no consultório. O tamanho ideal é quadrado ou retrato (ex: 800x1000). -->
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Foto do Dr. Luís Otávio no consultório" 
+                         class="relative z-10 rounded-[2.5rem] shadow-premium w-full object-cover h-[550px] border-4 border-white">
+                    
+                    <div class="absolute bottom-8 right-8 z-20 bg-white/95 backdrop-blur-sm px-8 py-5 rounded-3xl shadow-float border border-gray-100">
+                        <p class="text-medium text-xs font-bold uppercase tracking-wider mb-1">Responsável Técnico</p>
+                        <p class="text-dark font-extrabold text-xl">Dr. Luís Otávio</p>
+                        <p class="text-secondary font-bold text-sm mt-1">CROSP 139199</p>
+                    </div>
+                </div>
+
+                <!-- Textos -->
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-dark mb-8 leading-[1.2]">Muito além dos dentes, cuidamos de pessoas.</h2>
+                    <p class="text-lg text-medium mb-6 leading-relaxed">
+                        Meu compromisso na <strong class="text-primary font-bold">Ramos Odontologia</strong> é transformar a sua ida ao dentista em uma experiência confortável, transparente e com resultados que você vai se orgulhar.
+                    </p>
+                    <p class="text-medium mb-10 leading-relaxed">
+                        Aliamos tecnologia de ponta, pontualidade rigorosa e biossegurança em um ambiente acolhedor no coração de Araraquara. Cada plano de tratamento é desenhado de forma única, ouvindo suas reais necessidades.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-primary shrink-0"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4 class="font-bold text-dark mb-1">Pontualidade</h4>
+                                <p class="text-xs text-medium">Respeitamos seu tempo.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-primary shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4 class="font-bold text-dark mb-1">Biossegurança</h4>
+                                <p class="text-xs text-medium">Esterilização rigorosa.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/5516999999999" target="_blank" class="inline-flex items-center gap-3 bg-primary hover:bg-[#083a73] text-white px-10 py-4 rounded-full font-bold shadow-premium transition-transform transform hover:-translate-y-1">
+                        Agendar minha primeira avaliação
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LOCALIZAÇÃO E CONTATO FINAL (Bem estruturado) -->
+    <section id="localizacao" class="bg-dark text-white py-32">
+        <div class="container mx-auto px-6 max-w-7xl reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-16 items-center">
+                
+                <!-- Info -->
+                <div class="lg:col-span-2">
+                    <span class="text-secondary font-bold tracking-[0.2em] uppercase text-xs mb-3 block">Contato & Endereço</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-10">Fácil acesso no Centro de Araraquara</h2>
+                    
+                    <ul class="space-y-8 mb-12">
+                        <li class="flex items-start gap-5">
+                            <i class="fa-solid fa-location-dot text-2xl text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Endereço</h4>
+                                <p class="text-gray-400 text-sm leading-relaxed">Rua Nove de Julho, 1121<br>Centro, Araraquara - SP<br>CEP: 14801-295</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-5">
+                            <i class="fa-brands fa-whatsapp text-2xl text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Agendamento</h4>
+                                <p class="text-gray-400 text-sm leading-relaxed">Atendimento exclusivo via WhatsApp.<br>Região (16)</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-5">
+                            <i class="fa-regular fa-clock text-2xl text-secondary mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Horário</h4>
+                                <p class="text-gray-400 text-sm leading-relaxed">Segunda a Sexta<br><span class="text-secondary font-semibold">Apenas com hora marcada</span></p>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <a href="https://maps.google.com/?q=Rua+Nove+de+Julho,+1121+-+Centro,+Araraquara+-+SP" target="_blank" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white py-4 px-8 rounded-full font-bold transition-colors inline-flex items-center gap-3">
+                        <i class="fa-solid fa-location-arrow"></i> Abrir Rota no GPS
+                    </a>
+                </div>
+
+                <!-- Mapa -->
+                <div class="lg:col-span-3 h-[450px] rounded-[2.5rem] overflow-hidden shadow-2xl relative border-4 border-gray-800">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3689.873523456789!2d-48.1770!3d-21.7946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b8f3d000000000%3A0x0!2sRua%20Nove%20de%20Julho%2C%201121%20-%20Centro%2C%20Araraquara%20-%20SP%2C%2014801-295!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#050B14] text-gray-500 py-10 border-t border-gray-800 text-sm text-center">
+        <div class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Ramos Odontologia. RT: Dr. Luís Otávio - CROSP 139199.</p>
+            <p>Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="https://wa.me/5516999999999?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Ramos%20Odontologia." 
+       target="_blank" 
+       class="fixed bottom-8 right-8 bg-whatsapp hover:bg-whatsapphover text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-premium z-50 transition-transform transform hover:scale-110 btn-whatsapp-pulse">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Menu Mobile
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const links = document.querySelectorAll('.mobile-link');
+
+        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        links.forEach(link => link.addEventListener('click', () => menu.classList.add('hidden')));
+
+        // Efeito de revelação de elementos ao fazer scroll
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Chama uma vez para exibir os elementos iniciais
+    </script>
+</body>
+</html>
