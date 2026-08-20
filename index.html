@@ -65,7 +65,7 @@
 </head>
 <body class="font-sans text-dark bg-white antialiased selection:bg-secondary selection:text-white relative">
 
-    <!-- HEADER / NAVBAR (Mais espaçado e minimalista) -->
+    <!-- HEADER / NAVBAR -->
     <header class="sticky top-0 bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
         <div class="container mx-auto px-6 max-w-7xl flex justify-between items-center py-5">
             
@@ -118,15 +118,13 @@
         </div>
     </header>
 
-    <!-- 1. HERO SECTION (Muito limpa, focada no título e na conversão) -->
+    <!-- 1. HERO SECTION -->
     <section id="inicio" class="relative bg-light pt-20 pb-32 overflow-hidden">
-        <!-- Elemento de design (círculos desfocados para dar profundidade) -->
         <div class="absolute top-0 right-0 -mr-32 -mt-32 w-[500px] h-[500px] rounded-full bg-blue-100/50 blur-[80px]"></div>
         
         <div class="container mx-auto px-6 max-w-7xl relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                 
-                <!-- Textos e CTA -->
                 <div class="order-2 lg:order-1 text-center lg:text-left mt-10 lg:mt-0">
                     <div class="inline-flex items-center gap-2 bg-white text-primary font-bold text-xs px-4 py-2 rounded-full mb-8 shadow-sm border border-blue-50 tracking-wide uppercase">
                         <span class="w-2 h-2 rounded-full bg-secondary"></span>
@@ -146,43 +144,19 @@
                             <i class="fa-brands fa-whatsapp text-2xl mr-3"></i> Agendar pelo WhatsApp
                         </a>
                     </div>
-
-                    <!-- Gatilhos de Confiança com mais respiro -->
-                    <div class="mt-12 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-8 border-t border-gray-200 pt-8">
-                        <div class="flex items-center gap-3 text-sm font-semibold text-medium">
-                            <div class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary"><i class="fa-solid fa-user-doctor"></i></div>
-                            Dr. Luís Otávio
-                        </div>
-                        <div class="flex items-center gap-3 text-sm font-semibold text-medium">
-                            <div class="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary"><i class="fa-solid fa-id-card"></i></div>
-                            CROSP 139199
-                        </div>
-                    </div>
                 </div>
 
-                <!-- Imagem Hero (Foto abstrata limpa de consultório, sem pessoas para evitar erros) -->
                 <div class="order-1 lg:order-2 relative reveal">
                     <div class="relative rounded-[2.5rem] overflow-hidden shadow-float border-[8px] border-white z-10 aspect-[4/5] md:aspect-square object-cover">
-                        <!-- IMAGEM DE CONSULTÓRIO LIMPA (Substitui o problema do "fisioterapeuta") -->
+                        <!-- IMAGEM ILUSTRATIVA DE CONSULTÓRIO -->
                         <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Consultório Odontológico Moderno" class="w-full h-full object-cover">
-                    </div>
-                    <!-- Card flutuante para dar um toque de design moderno -->
-                    <div class="absolute -bottom-6 -left-6 bg-white p-5 rounded-2xl shadow-premium border border-gray-50 flex items-center gap-4 z-20">
-                        <div class="w-12 h-12 bg-green-50 text-whatsapp rounded-full flex items-center justify-center text-xl">
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <div>
-                            <p class="font-bold text-dark text-sm">Atendimento</p>
-                            <p class="text-xs text-medium">Humanizado e focado em você</p>
-                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 2. CAMPANHAS & PREVENÇÃO (Onde entram as suas artes reais!) -->
-    <!-- Essa seção tem muito espaço (py-32) e fundo branco puro para destacar as fotos -->
+    <!-- 2. CAMPANHAS & PREVENÇÃO (ONDE AS SUAS 3 ARTES ENTRAM) -->
     <section id="campanhas" class="bg-white py-32">
         <div class="container mx-auto px-6 max-w-7xl reveal">
             <div class="text-center max-w-3xl mx-auto mb-20">
@@ -191,53 +165,79 @@
                 <p class="text-medium text-lg">Muitos problemas graves começam de forma silenciosa. Conscientização é o primeiro passo para um tratamento de sucesso.</p>
             </div>
 
-            <!-- Grid elegante para as suas 3 imagens -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14">
                 
-                <!-- Imagem 1: Dor -->
+                <!-- INÍCIO DO CARD 1 -->
                 <div class="group rounded-3xl overflow-hidden shadow-premium hover:shadow-float transition-all duration-500 transform hover:-translate-y-2 bg-light">
-                    <!-- AQUI ENTRA SUA IMAGEM 1000913433.png -->
-                    <div class="aspect-square w-full overflow-hidden">
-                        <img src="1000913433.png" alt="Não espere a dor decidir por você" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="aspect-square w-full overflow-hidden bg-gray-200 relative flex items-center justify-center">
+                        
+                        <!-- ========================================================================= -->
+                        <!-- ⚠️ ATENÇÃO: FOTO 1 - MOÇA COM DOR (Substitua o src="")                  -->
+                        <!-- ========================================================================= -->
+                        <img 
+                            src="dor.png" 
+                            alt="Não espere a dor decidir por você" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <!-- ========================================================================= -->
+                        
                     </div>
                     <div class="p-8 bg-white">
                         <h3 class="text-xl font-bold text-primary mb-3">Urgências e Alívio</h3>
                         <p class="text-medium text-sm leading-relaxed mb-6">A dor é um sinal de alerta do seu corpo. Diagnóstico rápido previne tratamentos mais complexos e perda dentária.</p>
-                        <a href="https://wa.me/5516999999999" class="text-sm font-bold text-secondary flex items-center hover:text-primary transition-colors">Agendar avaliação <i class="fa-solid fa-arrow-right ml-2"></i></a>
                     </div>
                 </div>
+                <!-- FIM DO CARD 1 -->
 
-                <!-- Imagem 2: Aparelho -->
+                <!-- INÍCIO DO CARD 2 -->
                 <div class="group rounded-3xl overflow-hidden shadow-premium hover:shadow-float transition-all duration-500 transform hover:-translate-y-2 bg-light">
-                    <!-- AQUI ENTRA SUA IMAGEM 1000913435.png -->
-                    <div class="aspect-square w-full overflow-hidden">
-                        <img src="1000913435.png" alt="O aparelho só funciona se você colaborar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="aspect-square w-full overflow-hidden bg-gray-200 relative flex items-center justify-center">
+                        
+                        <!-- ========================================================================= -->
+                        <!-- ⚠️ ATENÇÃO: FOTO 2 - MOÇA DE APARELHO (Substitua o src="")              -->
+                        <!-- ========================================================================= -->
+                        <img 
+                            src="moça.png" 
+                            alt="O aparelho só funciona se você colaborar" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <!-- ========================================================================= -->
+
                     </div>
                     <div class="p-8 bg-white">
                         <h3 class="text-xl font-bold text-primary mb-3">Ortodontia</h3>
                         <p class="text-medium text-sm leading-relaxed mb-6">O alinhamento não é só estética. Melhora a mastigação, respiração e evita desgastes precoces na articulação.</p>
-                        <a href="https://wa.me/5516999999999" class="text-sm font-bold text-secondary flex items-center hover:text-primary transition-colors">Agendar avaliação <i class="fa-solid fa-arrow-right ml-2"></i></a>
                     </div>
                 </div>
+                <!-- FIM DO CARD 2 -->
 
-                <!-- Imagem 3: Odontopediatria -->
+                <!-- INÍCIO DO CARD 3 -->
                 <div class="group rounded-3xl overflow-hidden shadow-premium hover:shadow-float transition-all duration-500 transform hover:-translate-y-2 bg-light">
-                    <!-- AQUI ENTRA SUA IMAGEM 1000913434.png -->
-                    <div class="aspect-square w-full overflow-hidden">
-                        <img src="1000913434.png" alt="Primeira visita ao dentista" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="aspect-square w-full overflow-hidden bg-gray-200 relative flex items-center justify-center">
+                        
+                        <!-- ========================================================================= -->
+                        <!-- ⚠️ ATENÇÃO: FOTO 3 - CRIANÇA NO DENTISTA (Substitua o src="")           -->
+                        <!-- ========================================================================= -->
+                        <img 
+                            src="criança.png" 
+                            alt="Primeira visita ao dentista" 
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <!-- ========================================================================= -->
+
                     </div>
                     <div class="p-8 bg-white">
                         <h3 class="text-xl font-bold text-primary mb-3">Odontopediatria</h3>
                         <p class="text-medium text-sm leading-relaxed mb-6">O cuidado precoce cria memórias positivas e garante um desenvolvimento oral saudável desde os primeiros dentinhos.</p>
-                        <a href="https://wa.me/5516999999999" class="text-sm font-bold text-secondary flex items-center hover:text-primary transition-colors">Agendar avaliação <i class="fa-solid fa-arrow-right ml-2"></i></a>
                     </div>
                 </div>
+                <!-- FIM DO CARD 3 -->
 
             </div>
         </div>
     </section>
 
-    <!-- 3. ESPECIALIDADES (Design mais limpo, ícones sutis) -->
+    <!-- 3. ESPECIALIDADES -->
     <section id="especialidades" class="bg-light py-32 border-t border-gray-100">
         <div class="container mx-auto px-6 max-w-7xl reveal">
             <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
@@ -247,81 +247,44 @@
                 </div>
             </div>
 
-            <!-- Grid com mais espaço (gap-8 a gap-10) -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-                
-                <!-- Card Serviço -->
                 <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
-                        <i class="fa-solid fa-teeth-open text-2xl"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8"><i class="fa-solid fa-teeth-open text-2xl"></i></div>
                     <h3 class="text-xl font-bold text-dark mb-4">Ortodontia</h3>
                     <p class="text-medium text-sm leading-relaxed mb-8">Correção da mordida e alinhamento perfeito com aparelhos modernos e alinhadores estéticos.</p>
                 </div>
-
-                <!-- Card Serviço -->
                 <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
-                        <i class="fa-solid fa-wand-magic-sparkles text-2xl"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8"><i class="fa-solid fa-wand-magic-sparkles text-2xl"></i></div>
                     <h3 class="text-xl font-bold text-dark mb-4">Estética & Clareamento</h3>
                     <p class="text-medium text-sm leading-relaxed mb-8">Clareamento seguro e harmonização do formato dos dentes para um sorriso mais iluminado.</p>
                 </div>
-
-                <!-- Card Serviço -->
                 <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
-                        <i class="fa-solid fa-pump-medical text-2xl"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8"><i class="fa-solid fa-pump-medical text-2xl"></i></div>
                     <h3 class="text-xl font-bold text-dark mb-4">Limpeza Profissional</h3>
                     <p class="text-medium text-sm leading-relaxed mb-8">Prevenção contra cáries e gengivite através da remoção profunda de placa e tártaro (Profilaxia).</p>
-                </div>
-
-                <!-- Card Serviço -->
-                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
-                        <i class="fa-solid fa-kit-medical text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-dark mb-4">Urgências e Dor</h3>
-                    <p class="text-medium text-sm leading-relaxed mb-8">Atendimento humanizado focado no alívio imediato da dor e tratamento de canais.</p>
-                </div>
-
-                <!-- Card Serviço -->
-                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
-                        <i class="fa-solid fa-child text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-dark mb-4">Odontopediatria</h3>
-                    <p class="text-medium text-sm leading-relaxed mb-8">Cuidado gentil e lúdico para construir uma relação sem medo entre a criança e o dentista.</p>
-                </div>
-
-                <!-- Card Serviço -->
-                <div class="bg-white p-10 rounded-[2rem] border border-gray-100 hover:border-blue-100 shadow-sm hover:shadow-premium transition-all duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-primary mb-8">
-                        <i class="fa-solid fa-layer-group text-2xl"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-dark mb-4">Reabilitação Oral</h3>
-                    <p class="text-medium text-sm leading-relaxed mb-8">Restaurações estéticas de alta qualidade para devolver a função plena da sua mastigação.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. SOBRE O PROFISSIONAL E A CLÍNICA (Design Ultra Clean) -->
+    <!-- 4. SOBRE O PROFISSIONAL E A CLÍNICA -->
     <section id="sobre" class="bg-white py-32 overflow-hidden relative border-t border-gray-50">
         <div class="container mx-auto px-6 max-w-7xl relative z-10 reveal">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                 
-                <!-- Área reservada para a foto do Doutor -->
                 <div class="relative">
                     <div class="absolute -inset-4 bg-light rounded-[3rem] transform -rotate-2 z-0"></div>
                     
-                    <!-- LOCAL EXATO PARA A FOTO DO DR. LUIS OTÁVIO -->
-                    <!-- Recomendo uma foto dele sorrindo de braços cruzados, de jaleco, em fundo claro ou no consultório. O tamanho ideal é quadrado ou retrato (ex: 800x1000). -->
-                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-                         alt="Foto do Dr. Luís Otávio no consultório" 
-                         class="relative z-10 rounded-[2.5rem] shadow-premium w-full object-cover h-[550px] border-4 border-white">
-                    
+                    <!-- ========================================================================= -->
+                    <!-- ⚠️ ATENÇÃO: FOTO DO DR. LUÍS OTÁVIO (Substitua o src="")                  -->
+                    <!-- ========================================================================= -->
+                    <img 
+                        src="COLE_O_LINK_DA_FOTO_DO_DOUTOR_AQUI.jpg" 
+                        alt="Dr. Luís Otávio no consultório" 
+                        class="relative z-10 rounded-[2.5rem] shadow-premium w-full object-cover h-[550px] border-4 border-white bg-gray-200"
+                    >
+                    <!-- ========================================================================= -->
+
                     <div class="absolute bottom-8 right-8 z-20 bg-white/95 backdrop-blur-sm px-8 py-5 rounded-3xl shadow-float border border-gray-100">
                         <p class="text-medium text-xs font-bold uppercase tracking-wider mb-1">Responsável Técnico</p>
                         <p class="text-dark font-extrabold text-xl">Dr. Luís Otávio</p>
@@ -329,7 +292,6 @@
                     </div>
                 </div>
 
-                <!-- Textos -->
                 <div>
                     <h2 class="text-3xl md:text-5xl font-extrabold text-dark mb-8 leading-[1.2]">Muito além dos dentes, cuidamos de pessoas.</h2>
                     <p class="text-lg text-medium mb-6 leading-relaxed">
@@ -338,38 +300,16 @@
                     <p class="text-medium mb-10 leading-relaxed">
                         Aliamos tecnologia de ponta, pontualidade rigorosa e biossegurança em um ambiente acolhedor no coração de Araraquara. Cada plano de tratamento é desenhado de forma única, ouvindo suas reais necessidades.
                     </p>
-                    
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
-                        <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-primary shrink-0"><i class="fa-solid fa-clock"></i></div>
-                            <div>
-                                <h4 class="font-bold text-dark mb-1">Pontualidade</h4>
-                                <p class="text-xs text-medium">Respeitamos seu tempo.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-4">
-                            <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-primary shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
-                            <div>
-                                <h4 class="font-bold text-dark mb-1">Biossegurança</h4>
-                                <p class="text-xs text-medium">Esterilização rigorosa.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <a href="https://wa.me/5516999999999" target="_blank" class="inline-flex items-center gap-3 bg-primary hover:bg-[#083a73] text-white px-10 py-4 rounded-full font-bold shadow-premium transition-transform transform hover:-translate-y-1">
-                        Agendar minha primeira avaliação
-                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 5. LOCALIZAÇÃO E CONTATO FINAL (Bem estruturado) -->
+    <!-- 5. LOCALIZAÇÃO E CONTATO FINAL -->
     <section id="localizacao" class="bg-dark text-white py-32">
         <div class="container mx-auto px-6 max-w-7xl reveal">
             <div class="grid grid-cols-1 lg:grid-cols-5 gap-16 items-center">
                 
-                <!-- Info -->
                 <div class="lg:col-span-2">
                     <span class="text-secondary font-bold tracking-[0.2em] uppercase text-xs mb-3 block">Contato & Endereço</span>
                     <h2 class="text-3xl md:text-4xl font-extrabold mb-10">Fácil acesso no Centro de Araraquara</h2>
@@ -382,20 +322,6 @@
                                 <p class="text-gray-400 text-sm leading-relaxed">Rua Nove de Julho, 1121<br>Centro, Araraquara - SP<br>CEP: 14801-295</p>
                             </div>
                         </li>
-                        <li class="flex items-start gap-5">
-                            <i class="fa-brands fa-whatsapp text-2xl text-secondary mt-1"></i>
-                            <div>
-                                <h4 class="font-bold text-lg mb-1">Agendamento</h4>
-                                <p class="text-gray-400 text-sm leading-relaxed">Atendimento exclusivo via WhatsApp.<br>Região (16)</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-5">
-                            <i class="fa-regular fa-clock text-2xl text-secondary mt-1"></i>
-                            <div>
-                                <h4 class="font-bold text-lg mb-1">Horário</h4>
-                                <p class="text-gray-400 text-sm leading-relaxed">Segunda a Sexta<br><span class="text-secondary font-semibold">Apenas com hora marcada</span></p>
-                            </div>
-                        </li>
                     </ul>
 
                     <a href="https://maps.google.com/?q=Rua+Nove+de+Julho,+1121+-+Centro,+Araraquara+-+SP" target="_blank" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white py-4 px-8 rounded-full font-bold transition-colors inline-flex items-center gap-3">
@@ -403,7 +329,6 @@
                     </a>
                 </div>
 
-                <!-- Mapa -->
                 <div class="lg:col-span-3 h-[450px] rounded-[2.5rem] overflow-hidden shadow-2xl relative border-4 border-gray-800">
                     <iframe 
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3689.873523456789!2d-48.1770!3d-21.7946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94b8f3d000000000%3A0x0!2sRua%20Nove%20de%20Julho%2C%201121%20-%20Centro%2C%20Araraquara%20-%20SP%2C%2014801-295!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
@@ -428,7 +353,7 @@
     </footer>
 
     <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
-    <a href="https://wa.me/5516999999999?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Ramos%20Odontologia." 
+    <a href="https://wa.me/5516997507652?text=Ol%C3%A1,%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Ramos%20Odontologia." 
        target="_blank" 
        class="fixed bottom-8 right-8 bg-whatsapp hover:bg-whatsapphover text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-premium z-50 transition-transform transform hover:scale-110 btn-whatsapp-pulse">
         <i class="fa-brands fa-whatsapp"></i>
@@ -436,28 +361,22 @@
 
     <!-- SCRIPTS -->
     <script>
-        // Menu Mobile
         const btn = document.getElementById('mobile-menu-btn');
         const menu = document.getElementById('mobile-menu');
         const links = document.querySelectorAll('.mobile-link');
-
         btn.addEventListener('click', () => menu.classList.toggle('hidden'));
         links.forEach(link => link.addEventListener('click', () => menu.classList.add('hidden')));
 
-        // Efeito de revelação de elementos ao fazer scroll
         function reveal() {
             var reveals = document.querySelectorAll(".reveal");
             for (var i = 0; i < reveals.length; i++) {
                 var windowHeight = window.innerHeight;
                 var elementTop = reveals[i].getBoundingClientRect().top;
-                var elementVisible = 100;
-                if (elementTop < windowHeight - elementVisible) {
-                    reveals[i].classList.add("active");
-                }
+                if (elementTop < windowHeight - 100) reveals[i].classList.add("active");
             }
         }
         window.addEventListener("scroll", reveal);
-        reveal(); // Chama uma vez para exibir os elementos iniciais
+        reveal();
     </script>
 </body>
 </html>
